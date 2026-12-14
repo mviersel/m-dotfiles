@@ -69,12 +69,13 @@ auto_switch = false
 # reload_config = "prefix+shift+r"
 # open_notification_target = "prefix+o"
 # workspace_picker = "prefix+w"
+
 # goto = "prefix+g"
 # new_workspace = "prefix+shift+n"
 # new_worktree = "prefix+shift+g"
 # open_worktree = ""    # optional, unset by default
 # remove_worktree = ""  # optional, unset by default; opens confirmation
-rename_workspace = "prefix+."
+rename_workspace = "prefix+period"
 # close_workspace = "prefix+shift+d"
 # previous_workspace = "" # optional, unset by default
 # next_workspace = ""     # optional, unset by default
@@ -83,7 +84,7 @@ rename_workspace = "prefix+."
 # focus_agent = ""        # optional indexed binding, e.g. "prefix+alt+1..9"
 # remote_image_paste = "ctrl+v" # only active in herdr --remote; empty disables raw-key image paste
 # new_tab = "prefix+c"
-rename_tab = "prefix+,"
+rename_tab = "prefix+comma"
 # previous_tab = "prefix+p"
 # next_tab = "prefix+n"
 # switch_tab = "prefix+1..9"
@@ -121,6 +122,18 @@ rename_tab = "prefix+,"
 # key = "prefix+alt+g"
 # type = "pane"
 # command = "lazygit"
+
+[[keys.command]]
+key = "prefix+/"
+type = "plugin_action"
+command = "carlosiborra.find.open"
+description = "fuzzy find any terminal"
+
+[[keys.command]]
+key = "ctrl+/"
+type = "plugin_action"
+command = "lancodev.jump.open"
+description = "Jump to workspace"
 
 # Legacy indexed shortcut config is still parsed for compatibility.
 # Prefer switch_tab, switch_workspace, and focus_agent for new configs.
