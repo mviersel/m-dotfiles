@@ -59,3 +59,25 @@ APPLESCRIPT
 
     printf '%s\n' "$id"
 }
+
+werk-aan() {
+  open -b com.microsoft.teams2 
+  open -b com.microsoft.Outlook
+}
+
+werk-uit() {
+  local teams_pid outlook_pid teams_status outlook_status
+
+  osascript -e 'if application id "com.microsoft.teams2" is running then tell application id "com.microsoft.teams2" to quit' &
+  teams_pid=$!
+
+  osascript -e 'if application id "com.microsoft.Outlook" is running then tell application id "com.microsoft.Outlook" to quit' &
+  outlook_pid=$!
+
+  wait "$teams_pid"
+  teams_status=$?
+  wait "$outlook_pid"
+  outlook_status=$?
+
+  (( teams_status == 0 && outlook_status == 0 ))
+}
