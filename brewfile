@@ -1,13 +1,12 @@
 # Taps, necessary for adding packages
 tap "LargeModGames/spotatui", trusted: true
 tap "nikitabobko/tap", trusted: true
-tap "TheBoredTeam/boring-notch", trusted: true
 tap "FelixKratz/formulae", trusted: true
-tap "zennotes/tap/zennotes", trusted: true
-tap "nicojan/tap/chorus", trusted: true
+tap "zennotes/tap", trusted: true
 tap "abue-ammar/tinycast", trusted: true
 tap "osx-cross/avr", trusted: true
 tap "open-tap/casks", trusted:true
+tap "glzr-io/tap", trusted: true
 
 # Essential packages
 brew "btop"
@@ -38,7 +37,7 @@ brew "poppler"
 
 # Fonts
 cask "font-fira-code-nerd-font"
-cask "font-hack-nerd-Font"
+cask "font-hack-nerd-font"
 cask "font-sf-pro"
 cask "font-symbols-only-nerd-font"
 cask "sf-symbols"
@@ -96,7 +95,7 @@ cask "sf-symbols"
 
     # Utilties
     cask "bambu-studio"
-    cask "Karabiner-Elements"
+    cask "karabiner-elements"
     cask "hammerspoon"
     cask "latest"
     cask "pearcleaner"
