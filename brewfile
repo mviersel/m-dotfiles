@@ -56,6 +56,7 @@ cask "sf-symbols"
     cask "glzr-io/tap/glazewm"
     cask "glzr-io/tap/zebar"
     cask "nikitabobko/tap/aerospace"
+    cask "omniwm"
 
     # microsoft BS
     cask "microsoft-outlook"
@@ -112,4 +113,3 @@ cask "sf-symbols"
     cask "thaw"
 
     # Reminder/task list
-    cask "reminders-menubar"
