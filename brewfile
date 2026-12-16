@@ -1,12 +1,14 @@
-# Taps, necessary for adding packages
+# Taps, necessary for adding packages, trusted for usage
 tap "LargeModGames/spotatui", trusted: true
 tap "nikitabobko/tap", trusted: true
 tap "FelixKratz/formulae", trusted: true
 tap "zennotes/tap", trusted: true
 tap "abue-ammar/tinycast", trusted: true
 tap "osx-cross/avr", trusted: true
-tap "open-tap/casks", trusted:true
 tap "glzr-io/tap", trusted: true
+
+# Community fallback
+tap "open-tap/casks", trusted:true
 
 # Essential packages
 brew "btop"
@@ -34,6 +36,7 @@ brew "zsh-autosuggestions"
 brew "cmake"
 brew "typst"
 brew "poppler"
+brew "jq"
 
 # Fonts
 cask "font-fira-code-nerd-font"
@@ -110,4 +113,3 @@ cask "sf-symbols"
 
     # Reminder/task list
     cask "reminders-menubar"
-
