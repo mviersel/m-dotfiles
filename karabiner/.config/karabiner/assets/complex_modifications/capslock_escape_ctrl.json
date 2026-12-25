@@ -1,0 +1,32 @@
+{
+  "title": "Caps Lock: Escape on tap, ctrl on hold",
+  "rules": [
+    {
+      "description": "Caps Lock → Escape (tap), Left ctrl (hold)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "caps_lock",
+            "modifiers": {
+              "optional": ["any"]
+            }
+          },
+          "to": [
+            {
+              "key_code": "left_control"
+            }
+          ],
+          "to_if_alone": [
+            {
+              "key_code": "escape"
+            }
+          ],
+          "parameters": {
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        }
+      ]
+    }
+  ]
+}
